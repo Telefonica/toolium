@@ -5,6 +5,39 @@ Toolium Changelog
 ..
     version list
 
+.. _changelog-v3.10.0:
+
+v3.10.0 (2026-12-01)
+====================
+
+Bug Fixes
+---------
+
+* Adjust text analysis prompt to ensure low scored features list (`#491`_, `63249d3`_)
+
+* Harden the release workflow concurrency, timeout and checkout (`#490`_, `26d9d93`_)
+
+* Unicode log normalization (`#492`_, `6278c06`_)
+
+Features
+--------
+
+* Add DeepEval support for single and multi-turn LLM evaluation (`#485`_, `8e925e7`_)
+
+* Cut releases monthly instead of on every merge (`#489`_, `eb2ba43`_)
+
+.. _#485: https://github.com/Telefonica/toolium/pull/485
+.. _#489: https://github.com/Telefonica/toolium/pull/489
+.. _#490: https://github.com/Telefonica/toolium/pull/490
+.. _#491: https://github.com/Telefonica/toolium/pull/491
+.. _#492: https://github.com/Telefonica/toolium/pull/492
+.. _26d9d93: https://github.com/Telefonica/toolium/commit/26d9d93916d6185e48dfbf08388263c9fa054928
+.. _6278c06: https://github.com/Telefonica/toolium/commit/6278c063be88723625b6e380d7f6ececef46cb78
+.. _63249d3: https://github.com/Telefonica/toolium/commit/63249d3705d125cbb1bdf3f63fb990d897d28bde
+.. _8e925e7: https://github.com/Telefonica/toolium/commit/8e925e76a41938c83ef62be41e2d3ee3820698d5
+.. _eb2ba43: https://github.com/Telefonica/toolium/commit/eb2ba4374f3a477984cf64ec84b1da78e6c8cbe2
+
+
 .. _changelog-v3.9.0:
 
 v3.9.0 (2026-11-16)
